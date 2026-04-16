@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>manutenção | Peças</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container">
+        <div class="brand">
+          <h1>Controle de troca</h1>
+          <p>Aqui você vai controlar as trocas das peças da moto</p>
+        </div>
+        <nav class="topbar-nav">
+          <ul>
+            <li><a href="#hero">Início</a></li>
+            <li><a href="#cadastro-troca">Nova troca</a></li>
+            <li><a href="#historico">Histórico</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <section class="hero" id="hero">
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="badge">Status atual</span>
+            <h2>Minha MOTO</h2>
+            <p>
+              Aqui você consegue visualizar as informações da moto no
+              <strong>status</strong> atual
+            </p>
+            <a href="#cadastro-troca" class="btn btn-primary"
+              >Registrar troca</a
+            >
+          </div>
+          <div class="hero-card">
+            <h3>Informações da moto</h3>
+            <p>MOTO: FAZER 250</p>
+            <p>PLACA: SNN1J91</p>
+            <p>KM ATUAL: 37.250 KM</p>
+          </div>
+        </div>
+      </section>
+      <section class="resumo">
+        <div class="section-header">
+          <h2>Resumo geral de trocas</h2>
+          <p>Você vai ver algumas informações da moto e peças</p>
+        </div>
+        <div class="resumo-grid">
+          <article class="resumo-card">
+            <p>KM atual</p>
+            <p>37.250 KM</p>
+          </article>
+          <article class="resumo-card">
+            <p>Última troca</p>
+            <p>Óleo</p>
+            <p>30.520 KM</p>
+          </article>
+          <article class="resumo-card">
+            <p>Maior duração</p>
+            <p>Pastilha de freio</p>
+            <p>35.000 KM</p>
+          </article>
+          <article class="resumo-card">
+            <p>Gasto total</p>
+            <p>R$ 677</p>
+          </article>
+        </div>
+      </section>
+      <section class="cadastro-troca" id="cadastro-troca">
+        <div class="section-header">
+          <h2>Cadastro de peças</h2>
+          <p>Faça seu cadastro das peças para ter controle</p>
+        </div>
+        <form action="" class="form-troca" id="formTroca">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="peca">Peça</label>
+              <input type="text" id="peca" name="peca" placeholder="Óleo" />
+            </div>
+            <div class="form-group">
+              <label for="marca">Marca</label>
+              <input type="text" id="marca" name="marca" placeholder="Marca" />
+            </div>
+            <div class="form-group">
+              <label for="data">Data</label>
+              <input type="data" id="data" name="data" />
+            </div>
+            <div class="form-group">
+              <label for="quilometragem">Quilometragem</label>
+              <input
+                type="number"
+                id="quilometragem"
+                name="quilometragem"
+                placeholder="quilometragem"
+              />
+            </div>
+            <div class="form-group">
+              <label for="valor">Valor</label>
+              <input
+                type="number"
+                id="valor"
+                name="valor"
+                placeholder="Valor"
+                step="0.01"
+              />
+            </div>
+            <div class="form-group form-group-full">
+              <label for="observacao">Observação</label>
+              <textarea
+                id="observacao"
+                name="observacao"
+                placeholder="Digite uma observação sobre a troca"
+              ></textarea>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Salvar troca</button>
+            <button type="reset" class="btn btn-secondary">Limpar</button>
+          </div>
+        </form>
+      </section>
+      <section class="historico" id="historico">
+        <div class="section-header">
+          <h2>Histórico das trocas realizadas</h2>
+          <p>Veja todas as trocas já realizadas na sua moto</p>
+        </div>
+        <div class="filtros-fake">
+          <input type="text" placeholder="Buscar peça" />
+          <select name="filtro-peca" id="filtro-peca">
+            <option value="">Todas as peças</option>
+            <option value="oleo">Óleo</option>
+            <option value="freio">Freio</option>
+            <option value="pneu">Pneu</option>
+            <option value="relacao">Relação</option>
+          </select>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Peça</th>
+                <th>Marca</th>
+                <th>Data</th>
+                <th>KM</th>
+                <th>Valor</th>
+                <th>Observação</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Óleo</td>
+                <td>Yamalube</td>
+                <td>10/01/2026</td>
+                <td>35.000</td>
+                <td>R$ 45,00</td>
+                <td>Troca normal</td>
+                <td>Em dia</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

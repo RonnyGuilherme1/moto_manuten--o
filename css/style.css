@@ -3,9 +3,145 @@
   margin: 0;
   padding: 0;
 }
-body {
-  background-color: #2f6eaa;
+
+:root {
+  --topbar-height: 88px;
+  --container-width: 1500px;
+  --page-gap: 24px;
 }
 
-header {
+body {
+  min-height: 100vh;
+  background-color: #f5f6f8;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: min(var(--container-width), calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.topbar {
+  min-height: var(--topbar-height);
+  box-shadow: 1px 3px 5px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+}
+
+.topbar .container {
+  width: min(var(--container-width), calc(100% - 48px));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #000000;
+  gap: 24px;
+}
+
+.topbar .brand {
+  font-size: 14px;
+}
+
+.topbar-nav ul {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+}
+
+.topbar-nav a {
+  text-decoration: none;
+  color: #000000;
+}
+
+main.container {
+  padding: 24px 0 48px;
+}
+
+.top-content {
+  min-height: calc(60vh - var(--topbar-height) - 24px);
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: var(--page-gap);
+  align-items: start;
+}
+
+.cadastro-troca,
+.historico {
+  background-color: #fff;
+  box-shadow: 1px 1px 5px #e7eaf0;
+  border-radius: 16px;
+}
+
+.hero,
+.resumo {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-content,
+.resumo-content {
+  background-color: #ffffff;
+  width: 100%;
+  box-shadow: 1px 1px 5px #e7eaf0;
+  padding: 40px;
+  border-radius: 16px;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: 15px;
+}
+
+.hero-text {
+  padding: 10px;
+}
+
+.hero-text .badge {
+  display: flex;
+  width: 130px;
+  padding: 4px;
+  color: #1fa15a;
+  background-color: #e6f7ec;
+  border: 1px solid #ddf3e7;
+  border-radius: 8px;
+}
+.badge-dot {
+  width: 10px;
+  height: 10px;
+
+  margin: 3px 7px 0 0;
+  border-radius: 50%;
+  background-color: #1fa15a;
+}
+
+.hero-text h2 {
+  margin-top: 30px;
+}
+
+.hero-text p {
+  margin: 20px 0 55px 0;
+}
+
+.hero-text a {
+  text-decoration: none;
+  background-color: #0b52cf;
+  color: #fff;
+  padding: 14px;
+  border-radius: 7px;
+}
+
+.hero-card {
+  margin-top: 50px;
+  margin-bottom: 30px;
+  border: 1px solid #e7edf8;
+  border-radius: 6px;
+  background-color: #f6f9fd;
+  padding: 15px;
+  width: 370px;
+}
+
+.hero-card p {
+  background-color: #fff;
+  padding: 8px;
+  margin-top: 5px;
 }

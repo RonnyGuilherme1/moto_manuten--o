@@ -4,12 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=motorcycle"
+    />
     <title>manutenção | Peças</title>
   </head>
   <body>
     <header class="topbar">
       <div class="container">
         <div class="brand">
+          <span class="material-symbols-outlined"> motorcycle </span>
           <h1>Controle de troca</h1>
           <p>Aqui você vai controlar as trocas das peças da moto</p>
         </div>
@@ -23,53 +28,69 @@
       </div>
     </header>
     <main class="container">
-      <section class="hero" id="hero">
-        <div class="hero-content">
-          <div class="hero-text">
-            <span class="badge">Status atual</span>
-            <h2>Minha MOTO</h2>
-            <p>
-              Aqui você consegue visualizar as informações da moto no
-              <strong>status</strong> atual
-            </p>
-            <a href="#cadastro-troca" class="btn btn-primary"
-              >Registrar troca</a
-            >
+      <div class="top-content">
+        <section class="hero" id="hero">
+          <div class="hero-content">
+            <div class="hero-text">
+              <span class="badge">
+                <span class="badge-dot"></span>
+                Status atual
+              </span>
+              <h2>Minha Moto</h2>
+              <p>
+                Aqui você consegue visualizar as informações da moto no
+                <strong>status atual.</strong>
+              </p>
+              <a href="#cadastro-troca" class="btn btn-primary"
+                >Registrar troca</a
+              >
+            </div>
+            <div class="hero-card">
+              <h3>Informações da moto</h3>
+              <p>
+                <strong>MOTO:</strong>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FAZER
+                250
+              </p>
+              <p>
+                <strong>PLACA:</strong>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SNN1J91
+              </p>
+              <p>
+                <strong>KM ATUAL:</strong>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;37.250 KM
+              </p>
+            </div>
           </div>
-          <div class="hero-card">
-            <h3>Informações da moto</h3>
-            <p>MOTO: FAZER 250</p>
-            <p>PLACA: SNN1J91</p>
-            <p>KM ATUAL: 37.250 KM</p>
+        </section>
+        <section class="resumo" id="resumo">
+          <div class="resumo-content">
+            <div class="section-header">
+              <h2>Resumo geral de trocas</h2>
+            </div>
+            <div class="resumo-grid">
+              <article class="resumo-card">
+                <p>KM atual</p>
+                <p>37.250 KM</p>
+              </article>
+              <article class="resumo-card">
+                <p>Última troca</p>
+                <p>Óleo</p>
+                <p>30.520 KM</p>
+              </article>
+              <article class="resumo-card">
+                <p>Maior duração</p>
+                <p>Pastilha de freio</p>
+                <p>35.000 KM</p>
+              </article>
+              <article class="resumo-card">
+                <p>Gasto total</p>
+                <p>R$ 677</p>
+              </article>
+            </div>
           </div>
-        </div>
-      </section>
-      <section class="resumo">
-        <div class="section-header">
-          <h2>Resumo geral de trocas</h2>
-          <p>Você vai ver algumas informações da moto e peças</p>
-        </div>
-        <div class="resumo-grid">
-          <article class="resumo-card">
-            <p>KM atual</p>
-            <p>37.250 KM</p>
-          </article>
-          <article class="resumo-card">
-            <p>Última troca</p>
-            <p>Óleo</p>
-            <p>30.520 KM</p>
-          </article>
-          <article class="resumo-card">
-            <p>Maior duração</p>
-            <p>Pastilha de freio</p>
-            <p>35.000 KM</p>
-          </article>
-          <article class="resumo-card">
-            <p>Gasto total</p>
-            <p>R$ 677</p>
-          </article>
-        </div>
-      </section>
+        </section>
+      </div>
       <section class="cadastro-troca" id="cadastro-troca">
         <div class="section-header">
           <h2>Cadastro de peças</h2>
@@ -87,7 +108,7 @@
             </div>
             <div class="form-group">
               <label for="data">Data</label>
-              <input type="data" id="data" name="data" />
+              <input type="date" id="data" name="data" />
             </div>
             <div class="form-group">
               <label for="quilometragem">Quilometragem</label>

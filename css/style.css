@@ -142,6 +142,7 @@ main.container {
 .resumo {
   display: flex;
   justify-content: center;
+  min-height: 100%;
 }
 
 .hero-content,
@@ -276,8 +277,9 @@ main.container {
 .resumo-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 14px;
   padding: 12px 0 22px;
+  margin-top: 20px;
 }
 
 .resumo-card {

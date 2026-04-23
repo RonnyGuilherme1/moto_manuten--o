@@ -72,19 +72,25 @@
 
             <div class="hero-card">
               <h3>Informações da moto</h3>
-              <p>
-                <strong>MOTO:</strong>
-                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FAZER
-                250
-              </p>
-              <p>
-                <strong>PLACA:</strong>
-                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SNN1J91
-              </p>
-              <p>
-                <strong>KM ATUAL:</strong>
-                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;37.250 KM
-              </p>
+
+              <ul class="hero-info-list">
+                <li class="hero-info-row">
+                  <span class="hero-info-label">Moto:</span>
+                  <strong class="hero-info-value" id="mymotorcycle">-</strong>
+                </li>
+
+                <li class="hero-info-row">
+                  <span class="hero-info-label">Placa:</span>
+                  <strong class="hero-info-value" id="myplate">-</strong>
+                </li>
+
+                <li class="hero-info-row">
+                  <span class="hero-info-label">KM atual:</span>
+                  <strong class="hero-info-value">
+                    <span id="km">-</span> KM
+                  </strong>
+                </li>
+              </ul>
             </div>
           </div>
         </section>
@@ -163,13 +169,12 @@
           <div class="form-grid">
             <div class="form-group">
               <label for="pecas">Peças</label>
-              <select name="filtro-peca" class="filtro-peca" id="filtro-peca">
-                <option value="">Todas as peças</option>
-                <option value="oleo">Óleo</option>
-                <option value="freio">Freio</option>
-                <option value="pneu">Pneu</option>
-                <option value="relacao">Relação</option>
-              </select>
+              <input
+                type=" text"
+                id="filtro-peca"
+                name="Peça"
+                placeholder="Ex: Óleo"
+              />
             </div>
 
             <div class="form-group">
@@ -185,7 +190,7 @@
             <div class="form-group">
               <label for="quilometragem">Quilometragem</label>
               <input
-                type="km"
+                type="number"
                 id="quilometragem"
                 name="quilometragem"
                 placeholder="0.0"
@@ -204,15 +209,15 @@
                 step="0.01"
               />
             </div>
+          </div>
 
-            <div class="form-group form-group-full">
-              <label for="observacao">Observação</label>
-              <textarea
-                id="observacao"
-                name="observacao"
-                placeholder="Digite uma observação sobre a troca"
-              ></textarea>
-            </div>
+          <div class="form-group form-observacao">
+            <label for="observacao">Observações (opcional)</label>
+            <textarea
+              id="observacao"
+              name="observacao"
+              placeholder="Digite uma observação sobre a troca"
+            ></textarea>
           </div>
 
           <div class="form-actions">
@@ -228,7 +233,6 @@
           </div>
         </form>
       </section>
-
       <!-- HISTÓRICO -->
       <section class="historico" id="historico">
         <div class="section-header section-header-with-icon">
@@ -238,25 +242,30 @@
 
           <div>
             <h2>Histórico das trocas realizadas</h2>
-            <p>Veja todas as trocas já realizadas na sua moto</p>
           </div>
         </div>
 
         <div class="filtros-fake">
           <div class="input-with-icon">
-            <input type="text" placeholder="Buscar peça..." />
-            <span class="material-symbols-outlined">search</span>
+            <input type="text" id="buscarPeca" placeholder="Buscar peça..." />
+            <button
+              type="button"
+              class="icon-button"
+              id="btnBuscar"
+              aria-label="Buscar peça"
+            >
+              <span class="material-symbols-outlined">search</span>
+            </button>
           </div>
 
           <div class="select-with-icon">
-            <select name="filtro-peca" id="filtro-peca">
+            <select name="filtro-peca" class="filtro-peca" id="filtro-peca">
               <option value="">Todas as peças</option>
               <option value="oleo">Óleo</option>
               <option value="freio">Freio</option>
               <option value="pneu">Pneu</option>
               <option value="relacao">Relação</option>
             </select>
-            <span class="material-symbols-outlined">expand_more</span>
           </div>
         </div>
 
@@ -294,4 +303,5 @@
       </section>
     </main>
   </body>
+  <script src="main.js"></script>
 </html>

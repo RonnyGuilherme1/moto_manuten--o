@@ -63,11 +63,13 @@
                 Aqui você consegue visualizar as informações da moto no
                 <strong>status atual.</strong>
               </p>
-
-              <a href="#cadastro-troca" class="btn btn-primary">
-                <span class="material-symbols-outlined">add</span>
-                <span>Registrar troca</span>
-              </a>
+              <button
+                type="button"
+                class="btn btn-primary"
+                id="btn-config-motor"
+              >
+                Configurar moto
+              </button>
             </div>
 
             <div class="hero-card">
@@ -154,6 +156,44 @@
         </section>
       </div>
 
+      <!-- MODAL ESCONDIDO DO CADASTRO DA MOTO-->
+      <div class="modal-overlay hidden" id="modalMoto">
+        <div class="modal-box">
+          <div class="modal-header">
+            <h2>Configurar moto</h2>
+            <button type="button" class="modal-close" id="fecharModalMoto">
+              <span class="material-symbols-outlined">close</span>
+            </button>
+          </div>
+
+          <form class="modal-form" id="formMoto">
+            <div class="form-group">
+              <label for="inputMoto">Moto</label>
+              <input type="text" id="inputMoto" placeholder="Ex: Fazer 250" />
+            </div>
+
+            <div class="form-group">
+              <label for="inputPlaca">Placa</label>
+              <input type="text" id="inputPlaca" placeholder="Ex: ABC1D23" />
+            </div>
+
+            <div class="form-group">
+              <label for="inputKm">KM atual</label>
+              <input type="number" id="inputKm" placeholder="Ex: 37250" />
+            </div>
+
+            <div class="modal-actions">
+              <button type="button" class="btn-cancelar" id="cancelarModalMoto">
+                Cancelar
+              </button>
+              <button type="submit" class="btn-salvar" onclick="registro()">
+                Salvar
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
       <!-- CADASTRO -->
       <section class="cadastro-troca" id="cadastro-troca">
         <div class="section-header section-header-with-icon">
@@ -172,7 +212,7 @@
               <input
                 type=" text"
                 id="filtro-peca"
-                name="Peça"
+                name="peca"
                 placeholder="Ex: Óleo"
               />
             </div>

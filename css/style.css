@@ -194,7 +194,7 @@ main.container {
   margin: 20px 0 38px 0;
 }
 
-.hero-text a {
+.hero-text .btn-primary {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -204,9 +204,14 @@ main.container {
   padding: 14px 18px;
   border-radius: 10px;
   font-weight: 600;
+  border: 1px solid var(--border);
 }
 
-.hero-text a .material-symbols-outlined {
+.hero-text .btn-primary:hover {
+  cursor: pointer;
+}
+
+.hero-text .btn-primary .material-symbols-outlined {
   display: grid;
   place-items: center;
   width: 18px;
@@ -348,6 +353,123 @@ main.container {
 .resumo-card-purple .resumo-icon {
   background-color: var(--purple-100);
   color: var(--purple-600);
+}
+
+/* MODAL */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(16, 24, 40, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 999;
+}
+
+.modal-overlay.hidden {
+  display: none;
+}
+
+.modal-box {
+  width: 100%;
+  max-width: 520px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(16, 24, 40, 0.18);
+  border: 1px solid var(--border);
+  padding: 24px;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.modal-header h2 {
+  font-size: 22px;
+  color: var(--text-900);
+}
+
+.modal-close {
+  border: none;
+  background: transparent;
+  color: var(--text-500);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-close .material-symbols-outlined {
+  font-size: 24px;
+}
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modal-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modal-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-700);
+}
+
+.modal-form input {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 14px;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.modal-form input:focus {
+  border-color: var(--blue-600);
+  box-shadow: 0 0 0 4px rgba(33, 91, 232, 0.12);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.modal-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.modal-actions .btn-salvar {
+  border: none;
+  background-color: var(--blue-600);
+  color: #fff;
+}
+
+.modal-actions .btn-cancelar {
+  border: 1px solid var(--border);
+  background-color: #fff;
+  color: var(--text-700);
 }
 
 /* CADASTRO */
